@@ -1,6 +1,6 @@
 ![julengine](https://i.imgur.com/lxicqKl.png)
 
-# julengine
+# JULENGINE
 
 A vocal pitch correction (autotune) plugin available in VST3 / AU formats, with a standalone application for testing without a DAW.
 
